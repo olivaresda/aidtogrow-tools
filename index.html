@@ -9,16 +9,16 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: 'DM Sans', sans-serif; background: #F5F4F0; min-height: 100vh; display: flex; align-items: flex-start; justify-content: center; padding: 2rem 1rem; }
   .page { background: #fff; border-radius: 16px; max-width: 720px; width: 100%; padding: 2rem; box-shadow: 0 2px 24px rgba(0,0,0,0.07); }
-
+ 
   .nb-header { display: flex; align-items: center; gap: 12px; margin-bottom: 1.5rem; padding-bottom: 1rem; border-bottom: 0.5px solid #e0dfd8; }
   .nb-logo { background: #0F1B35; color: #2DFFCB; font-family: 'Syne', sans-serif; font-size: 12px; font-weight: 700; padding: 6px 10px; border-radius: 6px; letter-spacing: 0.05em; }
   .nb-title { font-family: 'Syne', sans-serif; font-size: 16px; font-weight: 500; color: #1a1a1a; }
   .nb-subtitle { font-size: 12px; color: #888; margin-top: 2px; }
-
+ 
   .nb-controls { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 1.25rem; }
   .nb-control-full { grid-column: 1 / -1; }
   .nb-label { font-size: 11px; font-weight: 500; color: #666; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 5px; }
-
+ 
   select, input[type="text"] {
     width: 100%; font-family: 'DM Sans', sans-serif; font-size: 13px;
     border: 0.5px solid #ccc; border-radius: 8px; padding: 8px 10px;
@@ -26,7 +26,7 @@
     transition: border-color 0.15s;
   }
   select:focus, input[type="text"]:focus { border-color: #2DFFCB; }
-
+ 
   /* Toggle web search */
   .nb-toggle-row { display: flex; align-items: center; gap: 10px; margin-bottom: 1rem; }
   .nb-toggle-label { font-size: 12px; color: #555; }
@@ -39,7 +39,7 @@
   .nb-toggle-badge { font-size: 10px; padding: 2px 7px; border-radius: 4px; font-weight: 500; }
   .nb-toggle-badge.on { background: #E1F5EE; color: #0F6E56; }
   .nb-toggle-badge.off { background: #f0f0ec; color: #888; }
-
+ 
   .nb-btn {
     width: 100%; font-family: 'Syne', sans-serif; font-size: 13px; font-weight: 700;
     letter-spacing: 0.04em; background: #0F1B35; color: #2DFFCB; border: none;
@@ -48,25 +48,25 @@
   }
   .nb-btn:hover { opacity: 0.88; }
   .nb-btn:disabled { opacity: 0.4; cursor: not-allowed; }
-
+ 
   .nb-status { font-size: 12px; color: #555; padding: 8px 12px; background: #f0f0ec; border-radius: 6px; margin-bottom: 1rem; display: none; }
   .nb-status.visible { display: flex; align-items: center; gap: 8px; }
   .nb-status-dot { width: 6px; height: 6px; border-radius: 50%; background: #2DFFCB; animation: pulse 1s infinite; flex-shrink: 0; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
-
+ 
   .nb-output { display: none; }
   .nb-output.visible { display: block; }
-
+ 
   .nb-newsletter { border: 0.5px solid #ddd; border-radius: 12px; overflow: hidden; }
   .nb-nl-head { background: #0F1B35; padding: 1.25rem 1.5rem; }
   .nb-nl-brand { font-family: 'Syne', sans-serif; font-size: 10px; letter-spacing: 0.15em; color: rgba(45,255,203,0.7); margin-bottom: 4px; }
   .nb-nl-title { font-family: 'Syne', sans-serif; font-size: 20px; font-weight: 700; color: #fff; line-height: 1.2; }
   .nb-nl-meta { font-size: 11px; color: rgba(255,255,255,0.45); margin-top: 6px; }
   .nb-nl-body { padding: 1.25rem 1.5rem; background: #fff; }
-
+ 
   .nb-intro { font-size: 14px; color: #555; line-height: 1.6; border-left: 3px solid #2DFFCB; padding-left: 12px; margin-bottom: 1.5rem; }
   .nb-section-title { font-family: 'Syne', sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 0.12em; color: #aaa; text-transform: uppercase; margin: 1.25rem 0 0.75rem; }
-
+ 
   .nb-item { border: 0.5px solid #e5e5e5; border-radius: 8px; padding: 12px 14px; margin-bottom: 10px; }
   .nb-item-tag { display: inline-block; font-size: 10px; font-weight: 500; padding: 2px 8px; border-radius: 4px; margin-bottom: 6px; }
   .nb-item-tag.ai { background: #E1F5EE; color: #0F6E56; }
@@ -77,27 +77,30 @@
   .nb-item-summary { font-size: 13px; color: #555; line-height: 1.55; margin-bottom: 6px; }
   .nb-item-takeaway { font-size: 12px; color: #0F6E56; background: #E1F5EE; padding: 5px 9px; border-radius: 4px; }
   .nb-item-takeaway strong { font-weight: 500; }
-
+ 
   .nb-cta { background: #0F1B35; border-radius: 8px; padding: 1rem 1.25rem; margin-top: 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
   .nb-cta-text { font-size: 13px; color: rgba(255,255,255,0.8); }
   .nb-cta-text strong { color: #fff; display: block; font-family: 'Syne', sans-serif; font-size: 14px; margin-bottom: 2px; }
   .nb-cta-link { font-size: 12px; font-weight: 500; color: #2DFFCB; white-space: nowrap; text-decoration: none; border: 1px solid rgba(45,255,203,0.4); padding: 6px 14px; border-radius: 6px; }
   .nb-cta-link:hover { background: rgba(45,255,203,0.1); }
-
+ 
   .nb-metric { font-size: 11px; color: #888; margin-top: 1rem; padding-top: 1rem; border-top: 0.5px solid #eee; }
   .nb-metric strong { color: #555; }
-
+ 
   .nb-actions { display: flex; gap: 8px; margin-top: 1rem; flex-wrap: wrap; }
   .nb-act-btn { flex: 1; min-width: 120px; font-size: 12px; padding: 8px; border-radius: 6px; cursor: pointer; font-family: 'DM Sans', sans-serif; background: #f5f5f0; border: 0.5px solid #ccc; color: #333; transition: background 0.15s; }
   .nb-act-btn:hover { background: #eaeae4; }
-
+ 
   .nb-error { font-size: 13px; color: #a32d2d; background: #FCEBEB; border-radius: 6px; padding: 10px 14px; margin-top: 0.5rem; display: none; }
   .nb-error.visible { display: block; }
   .nb-print-footer { display: none; font-size: 10px; color: #bbb; text-align: center; margin-top: 14px; }
-
+ 
   @media print {
-    @page { margin: 15mm 18mm; }
-    body { background: #fff !important; padding: 0 !important; }
+    @page {
+      margin: 0;          /* Elimina encabezado y pie de página del navegador */
+      size: A4 portrait;
+    }
+    body { background: #fff !important; padding: 12mm 16mm !important; } /* Compensar con padding */
     .page { box-shadow: none !important; border-radius: 0 !important; padding: 0 !important; max-width: 100% !important; }
     .nb-header, .nb-controls, #nb-apikey, .nb-btn, .nb-status, .nb-error,
     .nb-actions, .nb-metric, .nb-toggle-row, #nb-linkedin-preview { display: none !important; }
@@ -116,7 +119,7 @@
 </head>
 <body>
 <div class="page">
-
+ 
   <div class="nb-header">
     <div class="nb-logo">ATG</div>
     <div>
@@ -124,7 +127,7 @@
       <div class="nb-subtitle">Busca noticias reales · filtra por relevancia · redacta listo para publicar</div>
     </div>
   </div>
-
+ 
   <div class="nb-controls">
     <div>
       <div class="nb-label">Tema principal</div>
@@ -145,7 +148,7 @@
       <input type="text" id="nb-cta" placeholder="Ej: Agenda tu demo gratuita" value="¿Quieres ver Alessandro en acción? Agenda una demo de 30 min." />
     </div>
   </div>
-
+ 
   <!-- Toggle web search -->
   <div class="nb-toggle-row">
     <label class="nb-toggle">
@@ -156,25 +159,25 @@
     <span class="nb-toggle-badge on" id="nb-search-badge">ACTIVA</span>
     <span style="font-size:11px;color:#aaa;">· Requiere acceso al tool web_search en tu plan de API</span>
   </div>
-
+ 
   <div class="nb-control-full" style="margin-bottom:1rem;">
     <div class="nb-label">API Key de Anthropic</div>
     <input type="password" id="nb-apikey" placeholder="sk-ant-api03-..." />
     <div style="font-size:11px;color:#aaa;margin-top:4px;">Obtén tu key en <a href="https://console.anthropic.com/settings/keys" target="_blank" style="color:#185FA5;">console.anthropic.com</a> · nunca se guarda ni se envía a terceros.</div>
   </div>
-
+ 
   <!-- Botón diagnóstico -->
   <button class="nb-btn" id="nb-test" style="background:#1a2e0f;color:#a3e635;font-size:11px;padding:8px;margin-bottom:0.5rem;">🔍 Probar conexión API antes de generar</button>
   <div id="nb-test-result" style="display:none;font-size:12px;padding:8px 12px;border-radius:6px;margin-bottom:1rem;"></div>
-
+ 
   <button class="nb-btn" id="nb-generate">Generar boletín con noticias reales ↗</button>
-
+ 
   <div class="nb-status" id="nb-status">
     <span class="nb-status-dot"></span>
     <span id="nb-status-text">Buscando noticias relevantes en la web...</span>
   </div>
   <div class="nb-error" id="nb-error"></div>
-
+ 
   <div class="nb-output" id="nb-output">
     <div class="nb-newsletter" id="nb-newsletter"></div>
     <div class="nb-actions">
@@ -190,9 +193,9 @@
     </div>
     <div class="nb-print-footer">Generado por Aidtogrow · aidtogrow.com · comercial@aidtogrow.com</div>
   </div>
-
+ 
 </div>
-
+ 
 <script>
 const btn = document.getElementById('nb-generate');
 const statusEl = document.getElementById('nb-status');
@@ -202,7 +205,7 @@ const newsletterEl = document.getElementById('nb-newsletter');
 const errorEl = document.getElementById('nb-error');
 const useSearchToggle = document.getElementById('nb-use-search');
 const searchBadge = document.getElementById('nb-search-badge');
-
+ 
 // Toggle badge UI
 useSearchToggle.addEventListener('change', () => {
   if (useSearchToggle.checked) {
@@ -213,7 +216,7 @@ useSearchToggle.addEventListener('change', () => {
     searchBadge.className = 'nb-toggle-badge off';
   }
 });
-
+ 
 btn.addEventListener('click', async () => {
   const apiKey = document.getElementById('nb-apikey').value.trim();
   const topic = document.getElementById('nb-topic').value;
@@ -221,13 +224,13 @@ btn.addEventListener('click', async () => {
   const cta = document.getElementById('nb-cta').value;
   const useSearch = useSearchToggle.checked;
   const today = new Date().toLocaleDateString('es-CL', {day:'numeric', month:'long', year:'numeric'});
-
+ 
   if (!apiKey || !apiKey.startsWith('sk-')) {
     errorEl.textContent = 'Ingresa una API key válida de Anthropic (debe empezar con sk-ant-...).';
     errorEl.classList.add('visible');
     return;
   }
-
+ 
   btn.disabled = true;
   errorEl.classList.remove('visible');
   outputEl.classList.remove('visible');
@@ -235,12 +238,12 @@ btn.addEventListener('click', async () => {
   statusText.textContent = useSearch
     ? 'Buscando noticias relevantes en la web...'
     : 'Redactando boletín con conocimiento base...';
-
+ 
   const systemPrompt = useSearch
     ? `Eres el editor del boletín "Noticias en O2C" de Aidtogrow, empresa chilena líder en agentes de voz y texto con IA para sectores financiero, seguros y cobranzas en LatAm.
-
+ 
 Tu misión: producir un boletín semanal profesional, conciso y accionable.
-
+ 
 INSTRUCCIONES ESTRICTAS:
 1. Busca en la web las 3-4 noticias más relevantes de las últimas 2 semanas sobre: ${topic}
 2. Para cada noticia incluye: titular en español (máx 12 palabras), resumen de 2 oraciones cortas, y un takeaway accionable (máx 15 palabras). Sé muy conciso.
@@ -258,9 +261,9 @@ INSTRUCCIONES ESTRICTAS:
   ]
 }`
     : `Eres el editor del boletín "Noticias en O2C" de Aidtogrow, empresa chilena líder en agentes de voz y texto con IA para sectores financiero, seguros y cobranzas en LatAm.
-
+ 
 Tu misión: producir un boletín semanal profesional, conciso y accionable.
-
+ 
 INSTRUCCIONES ESTRICTAS:
 1. Basándote en tu conocimiento actualizado, selecciona 3-4 tendencias o desarrollos relevantes de los últimos meses sobre: ${topic}
 2. Para cada item incluye: titular en español (máx 12 palabras), resumen de 2 oraciones cortas, y un takeaway accionable (máx 15 palabras). Sé muy conciso.
@@ -277,9 +280,9 @@ INSTRUCCIONES ESTRICTAS:
     }
   ]
 }`;
-
+ 
   const userMsg = `Genera el boletín "${edition}" para hoy ${today}. El tema central es: ${topic}. Sé directo y enfocado en valor práctico para líderes de contact center y cobranzas en Chile y LatAm.`;
-
+ 
   // ─── Diagnóstico de conexión ─────────────────────────────────────
 document.getElementById('nb-test').addEventListener('click', async () => {
   const apiKey = document.getElementById('nb-apikey').value.trim();
@@ -288,17 +291,17 @@ document.getElementById('nb-test').addEventListener('click', async () => {
   resultEl.style.background = '#f0f0ec';
   resultEl.style.color = '#555';
   resultEl.textContent = '⏳ Probando...';
-
+ 
   if (!apiKey || !apiKey.startsWith('sk-')) {
     resultEl.style.background = '#FCEBEB'; resultEl.style.color = '#a32d2d';
     resultEl.textContent = '✗ API key inválida. Debe empezar con sk-ant-...';
     return;
   }
-
+ 
   // Test más simple posible: modelo conocido, sin tools
   const MODELS_TO_TEST = ['claude-sonnet-4-6', 'claude-haiku-4-5-20251001', 'claude-sonnet-4-20250514'];
   let passed = null, errorDetail = '';
-
+ 
   for (const m of MODELS_TO_TEST) {
     try {
       const r = await fetch('https://api.anthropic.com/v1/messages', {
@@ -320,7 +323,7 @@ document.getElementById('nb-test').addEventListener('click', async () => {
       errorDetail = `[${m}] HTTP ${r.status}: ${j?.error?.message || JSON.stringify(j)}`;
     } catch(e) { errorDetail = e.message; }
   }
-
+ 
   if (passed) {
     resultEl.style.background = '#E1F5EE'; resultEl.style.color = '#0F6E56';
     resultEl.textContent = `✓ Conexión OK · Modelo disponible: ${passed} · Usa este modelo en el boletín.`;
@@ -331,11 +334,11 @@ document.getElementById('nb-test').addEventListener('click', async () => {
     resultEl.textContent = `✗ Error en todos los modelos. Último error: ${errorDetail}`;
   }
 });
-
-
+ 
+ 
   const MODEL_PRIMARY  = window._workingModel || 'claude-sonnet-4-6'; // Detectado por diagnóstico o Sonnet 4.6
   const MODEL_FALLBACK = 'claude-haiku-4-5-20251001'; // Haiku como último fallback
-
+ 
   // Build headers (sin beta header — web_search ya no lo requiere)
   const headers = {
     'Content-Type': 'application/json',
@@ -343,7 +346,7 @@ document.getElementById('nb-test').addEventListener('click', async () => {
     'anthropic-version': '2023-06-01',
     'anthropic-dangerous-direct-browser-access': 'true'
   };
-
+ 
   // Helper: construir body
   const buildBody = (model, withSearch) => {
     const body = {
@@ -357,7 +360,7 @@ document.getElementById('nb-test').addEventListener('click', async () => {
     }
     return body;
   };
-
+ 
   // Helper: fetch con reporte de error detallado
   const callAPI = async (model, withSearch) => {
     const resp = await fetch('https://api.anthropic.com/v1/messages', {
@@ -375,18 +378,18 @@ document.getElementById('nb-test').addEventListener('click', async () => {
     }
     return resp.json();
   };
-
+ 
   try {
     statusText.textContent = 'Consultando fuentes y redactando boletín...';
-
+ 
     let data, notice = '';
-
+ 
     // Intento 1: modelo principal con búsqueda (si toggle activo)
     try {
       data = await callAPI(MODEL_PRIMARY, useSearch);
     } catch(e1) {
       console.warn('Intento 1 fallido:', e1.message);
-
+ 
       // Intento 2: modelo principal sin búsqueda
       try {
         statusText.textContent = 'Reintentando sin búsqueda web...';
@@ -394,7 +397,7 @@ document.getElementById('nb-test').addEventListener('click', async () => {
         notice = '⚠️ Web search no disponible en tu plan — generado con conocimiento base.';
       } catch(e2) {
         console.warn('Intento 2 fallido:', e2.message);
-
+ 
         // Intento 3: modelo alternativo sin búsqueda
         try {
           statusText.textContent = 'Probando modelo alternativo...';
@@ -406,9 +409,9 @@ document.getElementById('nb-test').addEventListener('click', async () => {
         }
       }
     }
-
+ 
     renderNewsletter(data, edition, cta, today, notice);
-
+ 
   } catch(err) {
     statusEl.classList.remove('visible');
     errorEl.textContent = 'Error: ' + err.message;
@@ -416,26 +419,26 @@ document.getElementById('nb-test').addEventListener('click', async () => {
   }
   btn.disabled = false;
 });
-
+ 
 function renderNewsletter(data, edition, cta, today, notice = '') {
   const textBlock = data.content.find(b => b.type === 'text');
   if (!textBlock) throw new Error('Sin respuesta de texto del agente');
-
+ 
   let raw = textBlock.text.trim().replace(/```json|```/g, '').trim();
   const idx = raw.indexOf('{');
   if (idx > 0) raw = raw.slice(idx);
   const lastBrace = raw.lastIndexOf('}');
   if (lastBrace !== -1) raw = raw.slice(0, lastBrace + 1);
-
+ 
   let parsed;
   try { parsed = JSON.parse(raw); }
   catch(e) { throw new Error('Error al parsear respuesta: ' + e.message); }
-
+ 
   window._parsedItems = parsed.items || [];
   window._parsedIntro = parsed.intro || '';
-
+ 
   const tagClass = t => ({'IA':'ai','LatAm':'latam','O2C':'o2c','Cobranza':'cobranza'}[t] || 'ai');
-
+ 
   const itemsHTML = (parsed.items || []).map(item => `
     <div class="nb-item">
       <span class="nb-item-tag ${tagClass(item.tag)}">${item.tag}</span>
@@ -443,11 +446,11 @@ function renderNewsletter(data, edition, cta, today, notice = '') {
       <div class="nb-item-summary">${item.summary}</div>
       <div class="nb-item-takeaway"><strong>Takeaway:</strong> ${item.takeaway}</div>
     </div>`).join('');
-
+ 
   const noticeHTML = notice
     ? `<div style="font-size:11px;color:#a36a1d;background:#FEF4E5;border-radius:5px;padding:6px 10px;margin-bottom:12px;">${notice}</div>`
     : '';
-
+ 
   newsletterEl.innerHTML = `
     <div class="nb-nl-head">
       <div class="nb-nl-brand">AIDTOGROW · NOTICIAS EN O2C</div>
@@ -467,19 +470,19 @@ function renderNewsletter(data, edition, cta, today, notice = '') {
         <a class="nb-cta-link" href="https://www.aidtogrow.com/es/" target="_blank">Agendar demo</a>
       </div>
     </div>`;
-
+ 
   statusEl.classList.remove('visible');
   outputEl.classList.add('visible');
   btn.disabled = false;
 }
-
+ 
 function copyNewsletter(btn) {
   const el = document.getElementById('nb-newsletter');
   navigator.clipboard.writeText(el.innerText)
     .then(() => { btn.textContent = 'Copiado ✓'; setTimeout(() => btn.textContent = 'Copiar texto', 2000); })
     .catch(() => {});
 }
-
+ 
 function exportLinkedIn(btn) {
   const preview = document.getElementById('nb-linkedin-preview');
   const ta = document.getElementById('nb-linkedin-text');
@@ -487,16 +490,16 @@ function exportLinkedIn(btn) {
   const edition = document.getElementById('nb-edition').value;
   const today = new Date().toLocaleDateString('es-CL', {day:'numeric', month:'long', year:'numeric'});
   const tagEmoji = {'IA':'🤖','LatAm':'🌎','O2C':'💰','Cobranza':'📞'};
-
+ 
   let text = `📰 Noticias en O2C ${edition}\n`;
   text += `${today} · Aidtogrow\n\n`;
   text += `──────────────────────\n\n`;
-
+ 
   if (window._parsedIntro) {
     text += `${window._parsedIntro}\n\n`;
     text += `──────────────────────\n\n`;
   }
-
+ 
   items.forEach((item, i) => {
     const emoji = tagEmoji[item.tag] || '📌';
     text += `${emoji} ${item.tag.toUpperCase()}\n`;
@@ -505,26 +508,27 @@ function exportLinkedIn(btn) {
     text += `✅ Takeaway: ${item.takeaway}\n\n`;
     if (i < items.length - 1) text += `──────────────────────\n\n`;
   });
-
+ 
   text += `\n🚀 ¿Quieres automatizar tu operación con IA?\n`;
   text += `Agenda una demo gratuita → https://www.aidtogrow.com/es/?utm_source=linkedin_o2c\n\n`;
   text += `#InteligenciaArtificial #O2C #Cobranza #LatAm #Automatización #ContactCenter`;
-
+ 
   ta.value = text;
   preview.style.display = 'block';
   preview.scrollIntoView({ behavior: 'smooth', block: 'start' });
   btn.textContent = 'Vista previa lista ✓';
   setTimeout(() => btn.textContent = 'Copiar para LinkedIn', 2500);
 }
-
+ 
 function copyLinkedInText(btn) {
   const ta = document.getElementById('nb-linkedin-text');
   navigator.clipboard.writeText(ta.value)
     .then(() => { btn.textContent = 'Copiado ✓'; setTimeout(() => btn.textContent = 'Copiar texto del editor', 2000); })
     .catch(() => {});
 }
-
+ 
 function exportPDF() { window.print(); }
 </script>
 </body>
 </html>
+ 
